@@ -1,0 +1,104 @@
+{
+  "OverallNotes": {
+    "Music": "Intriguing and whimsical at the beginning, building to a heartwarming and uplifting theme with soft piano, strings, and a gentle percussive beat, reflecting innocence and magic.",
+    "VisualStyle": "Photorealistic imagery with a whimsical and heartwarming aesthetic, maintaining consistent soft, warm color tones throughout. Emphasis on high-quality lighting, textures, and depth, resembling professional children's book illustrations brought to life.",
+    "VoiceoverStyle": "Gentle, warm, and inviting, with a tone that evokes nostalgia and wonder, encouraging connection to the story's themes of love and imagination."
+  },
+  "Segments": [
+    {
+      "SegmentNumber": 1,
+      "SegmentName": "Opener - A World of Wonder",
+      "SegmentStartTime": 0,
+      "SegmentEndTime": 10,
+      "Shots": [
+        {
+          "ShotNumber": 1,
+          "StartTime": 0,
+          "EndTime": 10,
+          "MediaType": "Video",
+          "StartingImage": "A magical, softly lit bedroom at golden hour, filled with antique wooden toys on a worn, patterned rug. Sunlight streams through a lace-curtained window, illuminating dust motes dancing in the air. A plush, slightly worn velveteen rabbit toy with a button eye is resting on a small, old wooden rocking horse in the foreground, bathed in a warm glow. The room feels cozy and full of hidden stories. The mood is nostalgic and enchanting. Framed as a wide shot with shallow depth of field, focusing on the rabbit. VisualStyle: Whimsical, heartwarming, photorealistic. Shot using Canon 5R, 35mm lens, f/2.0, soft golden backlight.",
+          "VideoAction": "The camera slowly pans across the cozy bedroom, coming to a gentle stop on the velveteen rabbit on the rocking horse, then a subtle zoom in on the rabbit's button eye.",
+          "TextOverlay": "Stories to dream with",
+          "VoiceOver": "Because every child deserves a story to dream with. Discover The Velveteen Rabbit, a timeless tale of love and imagination.",
+          "ProductShot": "False"
+        }
+      ]
+    },
+    {
+      "SegmentNumber": 2,
+      "SegmentName": "The Toy's Beginning",
+      "SegmentStartTime": 10,
+      "SegmentEndTime": 15,
+      "Shots": [
+        {
+          "ShotNumber": 2,
+          "StartTime": 10,
+          "EndTime": 15,
+          "MediaType": "Image",
+          "StartingImage": "A realistic portrayal of 'The Velveteen Rabbit' book cover, with its classic illustration of the rabbit, is gently placed on a child's antique wooden bedside table. Next to it, a small, slightly worn wooden soldier and a polished, smooth stone are visible. Soft, ambient light from a nearby window illuminates the scene. The wallpaper behind is a gentle pastel blue with a subtle pattern. The mood is calm and inviting. Framed as a medium shot with a clear focus on the book cover. VisualStyle: Nostalgic, gentle, photorealistic. Shot using Canon 5R, 50mm lens, f/2.8, soft natural window light.",
+          "VideoAction": "None",
+          "TextOverlay": "A timeless classic",
+          "VoiceOver": "Margery Williams' classic reminds us love makes toys truly real.",
+          "ProductShot": "True"
+        }
+      ]
+    },
+    {
+      "SegmentNumber": 3,
+      "SegmentName": "Becoming Real",
+      "SegmentStartTime": 15,
+      "SegmentEndTime": 20,
+      "Shots": [
+        {
+          "ShotNumber": 3,
+          "StartTime": 15,
+          "EndTime": 20,
+          "MediaType": "Video",
+          "StartingImage": "A 7-year-old boy, with shaggy light brown hair and bright blue eyes, wearing faded denim overalls and a striped t-shirt, is gently hugging a well-loved, slightly tattered velveteen rabbit in a sunlit playroom. The rabbit's fur is matted in places, and its ears are floppy from countless hugs. The boy's face holds a tender, loving expression. Soft, warm sunlight pours in from a window on the left, creating a gentle glow around them. The room contains simple, traditional wooden toys scattered on a braided rug. Framed as a medium close-up shot, focusing on the boy's embrace and the rabbit. VisualStyle: Heartwarming, innocent, photorealistic. Shot using Canon 5R, 85mm lens, f/1.8, soft natural light.",
+          "VideoAction": "The camera slowly zooms in on the boy's loving embrace of the rabbit, highlighting the wear and tear on the toy as a testament to affection.",
+          "TextOverlay": "Love makes it real",
+          "VoiceOver": "Experience the magical journey of a toy becoming real through a boy's affection.",
+          "ProductShot": "False"
+        }
+      ]
+    },
+    {
+      "SegmentNumber": 4,
+      "SegmentName": "The Transformation",
+      "SegmentStartTime": 20,
+      "SegmentEndTime": 25,
+      "Shots": [
+        {
+          "ShotNumber": 4,
+          "StartTime": 20,
+          "EndTime": 25,
+          "MediaType": "Video",
+          "StartingImage": "A mystical, dreamlike garden bathed in soft, ethereal light. Lush green foliage and delicate, glowing flowers surround a transformed, vibrant rabbit. The rabbit, now appearing 'real' with glossy eyes and soft, alive fur, stands gracefully amidst dewdrops sparkling like diamonds on the leaves. A faint, magical shimmer surrounds it, suggesting a moment of true transformation. The background is softly blurred, creating a magical depth. The mood is wondrous and hopeful. Framed as a full shot, showing the rabbit in its new form. VisualStyle: Enchanting, magical realism, photorealistic. Shot using Canon 5R, 100mm macro lens, f/2.8, soft diffused light with subtle internal glow.",
+          "VideoAction": "The camera slowly rotates around the transformed rabbit, showcasing its new, vibrant appearance as if coming to life.",
+          "TextOverlay": "True love transforms",
+          "VoiceOver": "Witness the power of true love and friendship in this heartwarming tale.",
+          "ProductShot": "False"
+        }
+      ]
+    },
+    {
+      "SegmentNumber": 5,
+      "SegmentName": "Final Call to Action",
+      "SegmentStartTime": 25,
+      "SegmentEndTime": 30,
+      "Shots": [
+        {
+          "ShotNumber": 5,
+          "StartTime": 25,
+          "EndTime": 30,
+          "MediaType": "Image",
+          "StartingImage": "The Velveteen Rabbit book cover is positioned upright and prominently displayed on a clean, elegant white wooden bookshelf. Several other beautifully bound, classic children's books are neatly arranged around it, creating a curated, inviting reading corner. A soft, warm overhead lamp casts a gentle, even light, highlighting the book's title and artwork. The mood is serene and educational. Framed as a medium shot, with a clear focus on the book. VisualStyle: Clean, inviting, photorealistic. Shot using Canon 5R, 50mm lens, f/4.0, soft ambient and overhead lighting.",
+          "VideoAction": "None",
+          "TextOverlay": "Find your magic today",
+          "VoiceOver": "Find magic and wonder. Get your copy of The Velveteen Rabbit today!",
+          "ProductShot": "True"
+        }
+      ]
+    }
+  ]
+}
