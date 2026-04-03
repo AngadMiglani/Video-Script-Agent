@@ -1,0 +1,123 @@
+{
+  "OverallNotes": {
+    "Music": "Upbeat, folksy, cheerful acoustic music, transitioning to a warm, inviting melody for the conclusion, with gentle background farm sounds.",
+    "VisualStyle": "Photorealistic, cheerful, idyllic farmyard. A warm and inviting color palette with vibrant reds, greens, and golden yellows, maintaining cinematic consistency across scenes.",
+    "VoiceoverStyle": "A warm, friendly, engaging female storyteller, clear and encouraging, with a slightly playful tone for animal refusals and a firm but gentle delivery for the moral."
+  },
+  "Segments": [
+    {
+      "SegmentNumber": 1,
+      "SegmentName": "Meet the Busy Hen",
+      "SegmentStartTime": 0.0,
+      "SegmentEndTime": 4.0,
+      "Shots": [
+        {
+          "ShotNumber": 1,
+          "StartTime": 0.0,
+          "EndTime": 4.0,
+          "MediaType": "Video",
+          "StartingImage": "A vibrant Little Red Hen, with bright red feathers and a purposeful stride, busily pecking at the ground in a sun-drenched, idyllic farmyard. In the background, a lazy pink pig wallows happily in a small mud puddle, and a fluffy orange cat naps stretched out on a hay bale. Lush green grass and rustic wooden fences define the cheerful setting. The morning light casts soft shadows. Shot using Canon 5R, 50mm lens, f/2.8, soft natural window light.",
+          "VideoAction": "Camera gently pans left, following the Little Red Hen as she moves, then subtly zooms out to reveal the lazy animals.",
+          "TextOverlay": "Meet the Little Red Hen!",
+          "VoiceOver": "On a busy farm, lived a very busy Little Red Hen who loved to work hard.",
+          "ProductShot": "False"
+        }
+      ]
+    },
+    {
+      "SegmentNumber": 2,
+      "SegmentName": "A Seed of an Idea",
+      "SegmentStartTime": 4.0,
+      "SegmentEndTime": 8.0,
+      "Shots": [
+        {
+          "ShotNumber": 2,
+          "StartTime": 4.0,
+          "EndTime": 8.0,
+          "MediaType": "Image",
+          "StartingImage": "A beautifully illustrated cover of 'The Little Red Hen' sits propped open on a rustic wooden kitchen counter, next to a small, golden wheat seed nestled in a patch of fertile soil in a tiny terracotta pot. Sunlight streams through a window, illuminating the scene. A small, vintage flour sack sits in the background. Shot using Canon 5R, 85mm lens, f/1.8, warm kitchen light.",
+          "VideoAction": "None",
+          "TextOverlay": "A Big Idea",
+          "VoiceOver": "One day, she found a tiny seed and had a BIG idea: to bake delicious bread for all!",
+          "ProductShot": "True"
+        }
+      ]
+    },
+    {
+      "SegmentNumber": 3,
+      "SegmentName": "The Refusals",
+      "SegmentStartTime": 8.0,
+      "SegmentEndTime": 13.0,
+      "Shots": [
+        {
+          "ShotNumber": 3,
+          "StartTime": 8.0,
+          "EndTime": 13.0,
+          "MediaType": "Video",
+          "StartingImage": "The Little Red Hen, holding a tiny shovel, looks expectantly at a lazy cat stretching languidly on a sunny porch. In the next moment, she approaches a pig rolling contentedly in mud, then a duck swimming idly in a pond, each animal dismissively shaking its head. The sun is bright, casting clear shadows. Shot using Canon 5R, 35mm lens, f/4, bright daylight.",
+          "VideoAction": "Rapid cuts between the Hen asking each animal, showing their lazy refusal with a head shake or dismissive shrug.",
+          "TextOverlay": "Who will help me?",
+          "VoiceOver": "Who will help me? Not I! said the lazy cat, pig, and duck. So, the Hen did it herself!",
+          "ProductShot": "False"
+        }
+      ]
+    },
+    {
+      "SegmentNumber": 4,
+      "SegmentName": "Hard Work & Growing Goodness",
+      "SegmentStartTime": 13.0,
+      "SegmentEndTime": 18.0,
+      "Shots": [
+        {
+          "ShotNumber": 4,
+          "StartTime": 13.0,
+          "EndTime": 18.0,
+          "MediaType": "Video",
+          "StartingImage": "A vibrant montage sequence showing the Little Red Hen's industrious efforts. She is seen carefully planting seeds, watering them with a tiny watering can, then the scene quickly transitions to green shoots emerging, growing taller into lush golden wheat stalks swaying gently in a light breeze. The sun is high, highlighting the rich textures of the field. Shot using Canon 5R, 24mm lens, f/8, clear morning sun.",
+          "VideoAction": "Fast-paced time-lapse showing the Hen planting, watering, and the wheat growing from seed to golden stalks, swaying.",
+          "TextOverlay": "Perseverance Pays Off!",
+          "VoiceOver": "She worked and worked, planting the seeds, watching them grow tall and golden under the sun.",
+          "ProductShot": "False"
+        }
+      ]
+    },
+    {
+      "SegmentNumber": 5,
+      "SegmentName": "The Sweet Reward",
+      "SegmentStartTime": 18.0,
+      "SegmentEndTime": 22.0,
+      "Shots": [
+        {
+          "ShotNumber": 5,
+          "StartTime": 18.0,
+          "EndTime": 22.0,
+          "MediaType": "Video",
+          "StartingImage": "Inside a rustic, cozy farm kitchen, a warm glow emanates from an old-fashioned oven. The Little Red Hen, wearing a pristine white apron, carefully pulls out a perfectly golden-brown loaf of bread, steam visibly rising in fragrant wisps. The aroma wafts through the open window, visually represented as a swirling mist, towards the eagerly sniffing pig, cat, and duck outside. Shot using Canon 5R, 50mm lens, f/2.8, warm oven light and soft window light.",
+          "VideoAction": "Slow pull of the bread from the oven, steam rising. Quick cut to the lazy animals outside sniffing the air excitedly.",
+          "TextOverlay": "Mmm, Fresh Bread!",
+          "VoiceOver": "Soon, a delicious smell filled the air, and guess who suddenly wanted to help eat the bread?",
+          "ProductShot": "False"
+        }
+      ]
+    },
+    {
+      "SegmentNumber": 6,
+      "SegmentName": "A Timeless Lesson",
+      "SegmentStartTime": 22.0,
+      "SegmentEndTime": 26.0,
+      "Shots": [
+        {
+          "ShotNumber": 6,
+          "StartTime": 22.0,
+          "EndTime": 26.0,
+          "MediaType": "Image",
+          "StartingImage": "The cover of 'The Little Red Hen' book is centrally displayed, clean and well-lit, lying open slightly on a pristine white wooden table next to a small, fresh slice of bread on a delicate doily. The background is softly blurred, showing a child's colorful drawing of a farm. 'Hard work pays off!' is subtly integrated nearby. Shot using Canon 5R, 85mm lens, f/1.8, soft studio light.",
+          "VideoAction": "None",
+          "TextOverlay": "Hard Work Pays Off!",
+          "VoiceOver": "This timeless tale teaches your child the sweet rewards of hard work and helping hands. Find your copy today!",
+          "ProductShot": "True"
+        }
+      ]
+    }
+  ]
+}

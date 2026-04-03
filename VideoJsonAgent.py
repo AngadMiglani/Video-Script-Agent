@@ -1,30 +1,64 @@
 import os
 import json
-from typing import List
+from typing import Any, List, Literal
 from dotenv import load_dotenv
 from google import genai
 from google.genai import types
-from pydantic import BaseModel
+from pydantic import BaseModel, field_validator
 from researchAgent import researchAgent
 
 load_dotenv()
 
 
-VideoGenerationInstruction = "VideoGenerationPrompt.md"
+VideoGenerationInstruction = "VideoAgentPrompt.md"
 with open(VideoGenerationInstruction, 'r', encoding='utf-8') as file:
     jsonInstructionString = file.read()
 
 
+class OverallNotesModel(BaseModel):
+    Music: str
+    VisualStyle: str
+    VoiceoverStyle: str
+
+
+class Shot(BaseModel):
+    ShotNumber: int
+    StartTime: float
+    EndTime: float
+    MediaType: Literal["Image", "Video"]
+    StartingImage: str
+    VideoAction: str
+    TextOverlay: str
+    VoiceOver: str
+    ProductShot: Literal["True", "False"]
+
+    @field_validator("ProductShot", mode="before")
+    @classmethod
+    def normalize_product_shot(cls, value: Any) -> Any:
+        if value is True:
+            return "True"
+        if value is False:
+            return "False"
+        if isinstance(value, str):
+            cleaned = value.strip().lower()
+            if cleaned == "true":
+                return "True"
+            if cleaned == "false":
+                return "False"
+        return value
+
+
 class Segment(BaseModel):
-    imagePrompt: str
-    textOverlay: str
-    voiceover: str
-    mediaType: str
-    productShot: bool
+    SegmentNumber: int
+    SegmentName: str
+    SegmentStartTime: float
+    SegmentEndTime: float
+    Shots: List[Shot]
 
 
 class VideoScript(BaseModel):
-    segments: List[Segment]
+    OverallNotes: OverallNotesModel
+    Segments: List[Segment]
 
 
 def generateVideoJson(input):
